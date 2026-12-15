@@ -1,0 +1,18 @@
+# Go
+/caramo-agent
+/caramo-agent.exe
+*.exe
+*.test
+*.out
+
+# Build output
+/dist/
+/build/
+
+# Local artefacts
+/tmp/
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/
