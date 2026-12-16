@@ -70,7 +70,7 @@ The agent speaks the **`qz-tray.js`-compatible** WebSocket protocol
 client ever prefers the commercial QZ Tray agent, the POS application code
 does not change — one `PrinterTransport` interface, two drivers.
 
-The protocol types are published as `@caramo/print-client` from
+The protocol types are published as `@caramo-technologies/print-client` from
 [`Caramo-Technologies/platform`](../platform).
 
 ---
